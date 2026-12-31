@@ -908,4 +908,6 @@ private fun BrowseGenre.icon(): ImageVector = when (this) {
     BrowseGenre.ANIMATION -> Icons.Default.Animation
     BrowseGenre.FAMILY -> Icons.Default.FamilyRestroom
     BrowseGenre.DOCUMENTARY -> Icons.Default.Videocam
+    BrowseGenre.ARABIC -> Icons.Default.Public
+    BrowseGenre.INTERNATIONAL -> Icons.Default.Language
 }
