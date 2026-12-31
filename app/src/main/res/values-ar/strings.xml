@@ -150,6 +150,8 @@
     <string name="genre_animation">رسوم متحركة</string>
     <string name="genre_family">عائلي</string>
     <string name="genre_documentary">وثائقي</string>
+    <string name="genre_arabic">أفلام عربية</string>
+    <string name="genre_international">أفلام أجنبية</string>
 
     <!-- Details -->
     <string name="details_play">تشغيل</string>
