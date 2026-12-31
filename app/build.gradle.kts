@@ -26,11 +26,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.ivor.openstream"
+        applicationId = "com.ivor.openstream.cinewave2"
         minSdk = 26
         targetSdk = 36
-        versionCode = 9
-        versionName = "3.0"
+        versionCode = 10
+        versionName = "3.1"
 
         val localProperties = Properties()
         val localPropertiesFile = rootProject.file("local.properties")
