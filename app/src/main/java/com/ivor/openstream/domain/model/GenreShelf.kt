@@ -85,6 +85,8 @@ val BrowseGenre.shelves: List<GenreShelf>
             GenreShelf(R.string.shelf_true_crime, movieGenres = "99", tvGenres = "99", keywords = "33722", votes = 20),
             GenreShelf(R.string.shelf_music, movieGenres = "99", tvGenres = "99", keywords = "246377|6029", votes = 20)
         )
+        // Language-based catalog pages show the complete filtered list, without genre shelves.
+        BrowseGenre.ARABIC, BrowseGenre.INTERNATIONAL -> emptyList()
     }
 
 private val JAPANESE = mapOf("with_original_language" to "ja")
