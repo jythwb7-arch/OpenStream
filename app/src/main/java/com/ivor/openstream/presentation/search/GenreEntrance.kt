@@ -39,6 +39,8 @@ internal val BrowseGenre.entrance: GenreEntrance
         BrowseGenre.THRILLER -> GenreEntrance.GLITCH
         BrowseGenre.ANIMATION, BrowseGenre.FAMILY -> GenreEntrance.BOUNCE
         BrowseGenre.DOCUMENTARY -> GenreEntrance.SHUTTER
+        BrowseGenre.ARABIC -> GenreEntrance.SLASH
+        BrowseGenre.INTERNATIONAL -> GenreEntrance.WARP
     }
 
 /**

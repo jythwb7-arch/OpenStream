@@ -155,4 +155,6 @@ internal val BrowseGenre.seed: Color
         BrowseGenre.ANIMATION -> Color(0xFF74B816)
         BrowseGenre.FAMILY -> Color(0xFF1C8FE0)
         BrowseGenre.DOCUMENTARY -> Color(0xFF12A594)
+        BrowseGenre.ARABIC -> Color(0xFF087F5B)
+        BrowseGenre.INTERNATIONAL -> Color(0xFF1971C2)
     }

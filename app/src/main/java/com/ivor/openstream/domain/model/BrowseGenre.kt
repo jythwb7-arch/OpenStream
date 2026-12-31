@@ -13,7 +13,11 @@ enum class BrowseGenre(
     val movieGenreId: Int?,
     val tvGenreId: Int?,
     /** Anime: Japanese animation rather than a TMDB genre. */
-    val isAnime: Boolean = false
+    val isAnime: Boolean = false,
+    /** Optional original-language filter for regional catalog sections. */
+    val originalLanguage: String? = null,
+    /** Optional language exclusion for the international catalog section. */
+    val excludedOriginalLanguage: String? = null
 ) {
     ANIME("Anime", R.string.genre_anime, 16, 16, isAnime = true),
     ACTION("Action", R.string.genre_action, 28, 10759),
@@ -27,5 +31,7 @@ enum class BrowseGenre(
     THRILLER("Thriller", R.string.genre_thriller, 53, null),
     ANIMATION("Animation", R.string.genre_animation, 16, 16),
     FAMILY("Family", R.string.genre_family, 10751, 10751),
-    DOCUMENTARY("Documentary", R.string.genre_documentary, 99, 99)
+    DOCUMENTARY("Documentary", R.string.genre_documentary, 99, 99),
+    ARABIC("Arabic", R.string.genre_arabic, null, null, originalLanguage = "ar"),
+    INTERNATIONAL("International", R.string.genre_international, null, null, excludedOriginalLanguage = "ar")
 }

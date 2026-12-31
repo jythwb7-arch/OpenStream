@@ -189,8 +189,14 @@ class AnimeRepositoryImpl @Inject constructor(
 
     override suspend fun discoverByGenre(genre: BrowseGenre, page: Int): Result<List<AnimeDto>> = runCatching {
         coroutineScope {
-            val common = mapOf("sort_by" to "popularity.desc", "include_adult" to "false", "page" to "$page") +
-                if (genre.isAnime) mapOf("with_original_language" to "ja") else emptyMap()
+            val common = buildMap {
+                put("sort_by", "popularity.desc")
+                put("include_adult", "false")
+                put("page", "$page")
+                if (genre.isAnime) put("with_original_language", "ja")
+                genre.originalLanguage?.let { put("with_original_language", it) }
+                genre.excludedOriginalLanguage?.let { put("without_original_language", it) }
+            }
             val movies = genre.movieGenreId?.let { id ->
                 async {
                     api.discoverMovieWith(common + mapOf("with_genres" to "$id", "vote_count.gte" to "50") + kids.movieDiscoverParams())
