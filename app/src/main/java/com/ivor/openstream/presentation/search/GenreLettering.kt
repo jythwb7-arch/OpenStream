@@ -123,5 +123,5 @@ private val BrowseGenre.font: Int
         BrowseGenre.THRILLER -> R.font.genre_thriller
         BrowseGenre.ANIMATION -> R.font.genre_animation
         BrowseGenre.FAMILY -> R.font.genre_family
-        BrowseGenre.DOCUMENTARY -> R.font.genre_documentary
+        BrowseGenre.DOCUMENTARY, BrowseGenre.ARABIC, BrowseGenre.INTERNATIONAL -> R.font.genre_documentary
     }
