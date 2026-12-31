@@ -150,6 +150,8 @@
     <string name="genre_animation">Animation</string>
     <string name="genre_family">Family</string>
     <string name="genre_documentary">Documentary</string>
+    <string name="genre_arabic">Arabic</string>
+    <string name="genre_international">International</string>
 
     <!-- Details -->
     <string name="details_play">Play</string>
